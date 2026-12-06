@@ -274,6 +274,9 @@ window.__featuresMapping = {
     "shadow-dom",
     "declarative-shadow-dom"
   ],
+  "binary-base64-hex-conversion": [
+    "uint8array-base64-hex"
+  ],
   "calculate-event-differentials": [
     "temporal",
     "intl-duration-format"
